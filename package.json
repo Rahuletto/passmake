@@ -23,6 +23,7 @@
     "path-to-regexp": "^6.3.0",
     "devalue": "^5.9.3",
     "prismjs": "^1.30.0",
-    "@babel/core": "^7.29.6"
+    "cookie": "^0.7.0",
+    "diff": "^5.2.2"
   }
 }
