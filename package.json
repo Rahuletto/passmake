@@ -21,6 +21,7 @@
     "@babel/helpers": "^7.26.10",
     "picomatch": "^2.3.2",
     "path-to-regexp": "^6.3.0",
-    "braces": "^3.0.3"
+    "braces": "^3.0.3",
+    "@babel/traverse": "^7.23.2"
   }
 }
