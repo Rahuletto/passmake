@@ -4,8 +4,4 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   compressHTML: true,
   excludeMiddleware: true,
-  experimental: {
-    viewTransitions: true,
-    optimizeHoistedScript: true
-  },
 });
