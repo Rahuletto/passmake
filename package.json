@@ -11,5 +11,8 @@
   },
   "dependencies": {
     "astro": "^2.10.7"
+  },
+  "overrides": {
+    "picomatch": "^2.3.2"
   }
 }
