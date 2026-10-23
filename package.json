@@ -11,5 +11,8 @@
   },
   "dependencies": {
     "astro": "^2.10.7"
+  },
+  "overrides": {
+    "braces": "^3.0.3"
   }
 }
