@@ -11,5 +11,8 @@
   },
   "dependencies": {
     "astro": "^2.10.7"
+  },
+  "overrides": {
+    "prismjs": "^1.30.0"
   }
 }
