@@ -11,5 +11,8 @@
   },
   "dependencies": {
     "astro": "^2.10.7"
+  },
+  "overrides": {
+    "postcss": "^8.5.23"
   }
 }
