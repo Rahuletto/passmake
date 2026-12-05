@@ -14,6 +14,7 @@
   },
   "overrides": {
     "postcss": "^8.5.23",
-    "rollup": "^3.30.0"
+    "rollup": "^3.30.0",
+    "source-map-js": "^1.2.2"
   }
 }
