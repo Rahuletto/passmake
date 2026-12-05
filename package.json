@@ -11,5 +11,8 @@
   },
   "dependencies": {
     "astro": "^2.10.7"
+  },
+  "overrides": {
+    "vite": "^6.4.4"
   }
 }
