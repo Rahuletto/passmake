@@ -22,6 +22,7 @@
     "picomatch": "^2.3.2",
     "path-to-regexp": "^6.3.0",
     "devalue": "^5.9.3",
-    "prismjs": "^1.30.0"
+    "prismjs": "^1.30.0",
+    "cookie": "^0.7.0"
   }
 }
