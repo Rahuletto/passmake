@@ -19,6 +19,7 @@
     "undici": "^6.29.1",
     "vite": "^6.4.4",
     "@babel/helpers": "^7.26.10",
-    "picomatch": "^2.3.2"
+    "picomatch": "^2.3.2",
+    "path-to-regexp": "^6.3.0"
   }
 }
