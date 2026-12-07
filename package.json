@@ -7,14 +7,19 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "build:workers": "astro build --config astro.config.cloudflare.mjs",
+    "deploy:workers": "npm run build:workers && wrangler deploy --config wrangler.jsonc",
+    "preview:workers": "astro preview --config astro.config.cloudflare.mjs"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^14.4.10",
     "astro": "^7.4.14",
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "esbuild": "^0.25.0"
+    "esbuild": "^0.25.0",
+    "wrangler": "^4.169.1"
   },
   "overrides": {
     "@babel/helpers": "^7.26.10",
